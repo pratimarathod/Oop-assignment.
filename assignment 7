@@ -1,0 +1,39 @@
+#include <iostream>
+using namespace std;
+
+class Person {
+public:
+    string name;
+    int age;
+    string contact;
+
+    void displayPerson() {
+        cout << "Name: " << name << endl;
+        cout << "Age: " << age << endl;
+        cout << "Contact: " << contact << endl;
+    }
+};
+
+class Student : public Person {
+public:
+    int rollNo;
+    string branch;
+
+    void displayStudent() {
+        displayPerson();
+        cout << "Roll No: " << rollNo << endl;
+        cout << "Branch: " << branch << endl;
+    }
+};
+
+int main() {
+    Student s;
+
+    s.name = "Riya";
+    s.age = 18;
+    s.contact = "9876543210";
+    s.rollNo = 101;
+    s.branch = "Computer Science";
+
+    return 0;
+}
