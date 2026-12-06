@@ -1,0 +1,39 @@
+#include <iostream>
+using namespace std;
+
+// Generic swap function using template
+template <class T>
+void swapValues(T &a, T &b) {
+    T temp = a;
+    a = b;
+    b = temp;
+}
+
+int main() {
+    int x, y;
+    float p, q;
+    char c1, c2;
+
+    cout << "Enter two integers: ";
+    cin >> x >> y;
+
+    cout << "Before swapping: " << x << " " << y << endl;
+    swapValues(x, y);
+    cout << "After swapping: " << x << " " << y << endl;
+
+    cout << "\nEnter two float values: ";
+    cin >> p >> q;
+
+    cout << "Before swapping: " << p << " " << q << endl;
+    swapValues(p, q);
+    cout << "After swapping: " << p << " " << q << endl;
+
+    cout << "\nEnter two characters: ";
+    cin >> c1 >> c2;
+
+    cout << "Before swapping: " << c1 << " " << c2 << endl;
+    swapValues(c1, c2);
+    cout << "After swapping: " << c1 << " " << c2 << endl;
+
+    return 0;
+}
